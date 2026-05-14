@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+livekit
+livekit-agents
+livekit-plugins-silero
+livekit-plugins-groq
+aiohttp

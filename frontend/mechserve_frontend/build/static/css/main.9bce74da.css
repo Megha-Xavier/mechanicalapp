@@ -1,0 +1,2 @@
+*{box-sizing:border-box;margin:0;padding:0}body{background:#0f172a;color:#e2e8f0;font-family:Segoe UI,sans-serif;min-height:100vh}@keyframes pulse{0%,to{box-shadow:0 0 40px #ffffff4d;transform:scale(1)}50%{box-shadow:0 0 60px #ffffff80;transform:scale(1.08)}}@keyframes ring-pulse{0%,to{opacity:.6;transform:scale(1)}50%{opacity:0;transform:scale(1.15)}}@keyframes blink{0%,to{opacity:1}50%{opacity:.3}}
+/*# sourceMappingURL=main.9bce74da.css.map*/
